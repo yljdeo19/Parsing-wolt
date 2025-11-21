@@ -1,0 +1,29 @@
+# === Общие вещи ===
+.DS_Store
+Thumbs.db
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+coverage/
+
+# === Python (если есть скрипты на питоне) ===
+__pycache__/
+*.py[cod]
+*.pyo
+env/
+venv/
+.venv/
+
+# === Логи ===
+logs/
+*.log
+
+# === Конфиги среды ===
+.env
+.env.*
